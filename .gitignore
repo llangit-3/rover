@@ -1,0 +1,13 @@
+# folder
+dataset/
+
+# files
+*.jpg
+*.jpeg
+*.png
+*.mp4
+*.csv
+*.zip
+*.tar
+*.h5
+*.pkl
