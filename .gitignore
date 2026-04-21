@@ -1,5 +1,7 @@
 # folder
+coco-raw/
 dataset/
+dataset_subset/
 
 # files
 *.jpg
